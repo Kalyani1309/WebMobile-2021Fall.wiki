@@ -28,11 +28,23 @@ Description: Course introduction and installations.
 
 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
+![](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson1/Documentation/Wiki%20Page.JPG)
+
 7. Create a branch for your repo and make a pull request
+
+![](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson1/Documentation/PR.JPG)
 
 8. Create an issue and describe your pull request
 
+![](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson1/Documentation/Issue.JPG)
+
 9. Sync both local repositories with the source and documentation folders with the remote repository
 
+![](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson1/Documentation/Sync%20local%20and%20remote%20repo.JPG)
+
 10. Fork an existing repository (Ex: https://github.com/angular/angular)
+
+![](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson1/Documentation/ForkAngularRepo.JPG)
+
+
 
