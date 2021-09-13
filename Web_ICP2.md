@@ -2,6 +2,8 @@
 
 ### Description: Introduction to HTML and CSS and discussion on HTML and CSS.
 
+### Video Link: https://youtu.be/8R7_vUEv6xY
+
 ## HTML Task
 ### Task-1
 1. Create an HTML document named "index.html".
