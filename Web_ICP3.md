@@ -29,6 +29,7 @@ The purpose of this task is utilize the components of Bootstrap Grid Layout for 
 9. Mockup: Link to the mockup (in the case below image is not clear)
 
 ## Video Link: 
+[ICP-3 Video](https://youtu.be/qxWMKCGh0vI)
 
 ## Task 1: Rock, Paper, Scissors
 
