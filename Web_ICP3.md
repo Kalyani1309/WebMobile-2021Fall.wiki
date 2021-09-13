@@ -4,11 +4,11 @@
 Bootstrap's basics, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
 
 ## Introduction:
-The purpose of this lesson is to utilize Bootstrap, specifically Grid Layout, to develop a responsive web page and Javascript to create a dynamic web page. The first task involves the development of a responsive web page with Bootstrap Grid Layout. The second task is to develop a dynamic web page using Javascript to build a Rock, Paper, Scissors game.
+The purpose of this lesson is to utilize Bootstrap, specifically Grid Layout, to develop a responsive web page and JavaScript to create a dynamic web page. The first task is to develop a dynamic web page using JavaScript to build a Rock, Paper, Scissors game. The second task involves the development of a responsive web page with Bootstrap Grid Layout. 
 
 **Task 1: Rock, Paper, Scissors**
 
-The purpose of this task is to build a Rock, Paper, Scissors game through a dynamic web page using Javascript.
+The purpose of this task is to build a Rock, Paper, Scissors game through a dynamic web page using JavaScript.
 
 1. Build the game of rock paper scissors using JavaScript
 2. A basic UI with buttons will be necessary
