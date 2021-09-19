@@ -1,10 +1,14 @@
 * [Introduction](https://github.com/Kalyani1309/WebMobile-2021Fall/wiki/Web_ICP4#introduction)
+* [Video Link](https://github.com/Kalyani1309/WebMobile-2021Fall/wiki/Web_ICP4#video-link)
 * [1. Hover Image](https://github.com/Kalyani1309/WebMobile-2021Fall/wiki/Web_ICP4#1-hover-image)
 * [2. GitHub User Finder](https://github.com/Kalyani1309/WebMobile-2021Fall/wiki/Web_ICP4#2-github-user-finder)
-* [Video Link](https://github.com/Kalyani1309/WebMobile-2021Fall/wiki/Web_ICP4#video-link)
+
 
 # Introduction
 We briefly look into object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery.
+
+# Video Link
+[ICP-4 Video](https://youtu.be/vhU-jXHpAjk)
 
 # 1. Hover Image
 
@@ -22,7 +26,7 @@ Image I
 
 Image II
 
-Solution:
+**Solution:**
 
 [HTML Source Code](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson4/Source/Task1/ImageHover.html)
 
@@ -67,7 +71,7 @@ Create an app that makes the call to the GitHub API (https://api.github.com/) an
 
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
-Solution:
+**Solution:**
 
 [HTML Source Code](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson4/Source/Task2/index.html)
 
@@ -224,5 +228,4 @@ The following screenshot shows the page after it has presented the search result
 
 ![9](https://github.com/Kalyani1309/WebMobile-2021Fall/blob/main/2021Fall-Web/Web_Lesson4/Documentation/9.JPG)
 
-# Video Link
 
